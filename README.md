@@ -1,29 +1,36 @@
-<p align="center">
-  <a href="https://getstisla.com">
-    <img src="https://avatars.githubusercontent.com/u/42943639?v=4" alt="SprayCompany logo" width="75" height="75">
-  </a>
-</p>
+# Aplikasi Mini Kasir Sederhana
 
-<h1 align="center">Spray Company</h1>
+Aplikasi kasir desktop untuk usaha makanan kecil. Dibuat dengan Java Swing di NetBeans, dengan MySQL sebagai basis datanya.
 
-<p>
-  Aplikasi Mini Kasir Sederhana menggunakan <b>Netbeans</b> & <b>MySQL</b> dengan bahasa pemrograman <b>Java</b>
-</p>
-<br>
+![Halaman pemesanan](image/order.png)
 
-## Bahan - Bahan
+<details>
+<summary>Tampilan lain</summary>
 
-- [Netbeans](https://netbeans.apache.org/download/index.html)<br>
-- [Xampp](https://www.apachefriends.org/download.html)
+![Halaman login](image/login.png)
+![Halaman admin](image/admin.png)
 
+</details>
 
-## Documentasi
+## Yang dibutuhkan
 
-![order](https://github.com/spraycompany/Aplikasi-Mini-Kasir-Sederhana/blob/main/image/order.png)
+- JDK 8 atau lebih baru
+- [NetBeans](https://netbeans.apache.org/)
+- [XAMPP](https://www.apachefriends.org/download.html), atau server MySQL lain
 
-## Contributors
-<table>
-  <tr>
-    <td align="center"><a href="https://github.com/napanapad"><img src="https://avatars.githubusercontent.com/u/85068724?v=4" width="100px;" alt=""/><br /><sub><b>Nurul Aulia Dewi</b></sub></a><br /><a href="#design-nurulaulia" title="Design">🎨</a></td>
-  </tr>
-</table>
+## Menjalankan
+
+1. Nyalakan MySQL, lalu buat database bernama `kasir`.
+2. Impor [`kasir.sql`](kasir.sql) ke database itu.
+3. Buka folder proyek ini di NetBeans, lalu jalankan.
+
+Pengaturan koneksi database ada di [`src/kasir/Koneksi.java`](src/kasir/Koneksi.java). Akun `admin` di `kasir.sql` hanya contoh, jadi ganti kata sandinya kalau aplikasinya dipakai sungguhan.
+
+## Kontributor
+
+- [Kuze](https://github.com/ricochandra13)
+- [Nurul Aulia Dewi](https://github.com/napanapad), desain
+
+## Lisensi
+
+[GPL-3.0](LICENSE)
